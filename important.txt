@@ -2,11 +2,11 @@
 
 2.)we create main .py so that we can call all comp from frontend
 
-3.)
+3.)in config file of ui we will put all details of frontend that we want as constatnt
 
-4.)
+4.)after ui we make llm module
 
-5.)
+5.)now we make builder graph. we will make a basic chatbot first
 
 6.)
 
